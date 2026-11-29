@@ -991,3 +991,13 @@
 *en*= Marcus is the kind relative. *lat*= Marcus familiaris benignus est.
 
 *en*= The aged father is not strict. *lat*= Pater senilis non est severus.
+
+*en*= Marcus also saves father. *lat*= Marcus quoque patrem servat.
+
+*en*= Father is not strict, but kind. *lat*= Pater non est severus, sed benignus.
+
+*en*= I have a kind father. *lat*= Patrem habeo benignum.
+
+*en*= He is kind. *lat*= Ille benignus est.
+
+*en*= You have a strict mother. *lat*= Matrem severam habes.
