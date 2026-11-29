@@ -1001,3 +1001,13 @@
 *en*= He is kind. *lat*= Ille benignus est.
 
 *en*= You have a strict mother. *lat*= Matrem severam habes.
+
+*en*= He is the head of the house. *lat*= Ille est paterfamilias.
+
+*en*= The woman has a wife. *lat*= Femina uxorem habet.
+
+*en*= The wife is also strict. *lat*= Uxor quoque est severa.
+
+*en*= The husband has a wife. *lat*= Maritus uxorem habet.
+
+*en*= The wives are also kind. *lat*= Uxores quoque benignae sunt.
