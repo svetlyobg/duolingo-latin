@@ -1011,3 +1011,5 @@
 *en*= The husband has a wife. *lat*= Maritus uxorem habet.
 
 *en*= The wives are also kind. *lat*= Uxores quoque benignae sunt.
+
+*en*= The father saves the relatives daily. *lat*= Cotidie pater familiares servat.
