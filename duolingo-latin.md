@@ -70,6 +70,7 @@
 * ille = he, illum = him, illi = they, illos = them: Ille me servat et ego illum servo.
 * cotidie (daily) and quoque (also) never change form.
 * Latinus is written with a capital letter (from Latium): litteras Latinas.
+* sed = but; it never changes form: Pater non est severus, sed benignus.
 
 #############################
 
@@ -1086,3 +1087,5 @@
 *en*= The wives are also kind. *lat*= Uxores quoque benignae sunt.
 
 *en*= The father saves the relatives daily. *lat*= Cotidie pater familiares servat.
+
+*en*= The paterfamilias has a mother. *lat*= Paterfamilias matrem habet.
