@@ -1,3 +1,76 @@
+# Grammar notes
+
+## Example: Pater familiares cotidie servat.
+
+* pater: the father, the one doing the saving, so it's the subject form.
+* familiares: the relatives, the ones being saved, so it's the object form. For this word type, the plural looks the same whether it's the subject or the object.
+* cotidie: daily. It never changes form, and it can go almost anywhere in the sentence. Pater cotidie familiares servat is equally correct.
+* servat: he/she saves. It's the sacrifico type: servo, servas, servat.
+
+## Subject vs object
+
+* The subject (who does the action) and the object (what the action is done to) have different endings, e.g. magistra (subject) vs magistram (object): Magistram video = I see the teacher.
+* With est (is), both sides stay in the subject form: Quis est magistra mea? Livia est discipula.
+* Word order is free because the endings show who does what: Iuvenes urbes servant = the young men save the cities.
+
+## Noun endings
+
+* discipulus type (also liber, ludus, filius, maritus):
+
+| | one | more than one |
+|---|---|---|
+| subject | discipulus | discipuli |
+| object | discipulum | discipulos |
+
+* discipula type (also filia, magistra, femina):
+
+| | one | more than one |
+|---|---|---|
+| subject | discipula | discipulae |
+| object | discipulam | discipulas |
+
+* pater type (also mater, uxor, urbs, iuvenis, familiaris): object pater -> patrem, mater -> matrem, uxor -> uxorem. Plural uxores, urbes, iuvenes, familiares - the same form for subject and object.
+* sepulchrum type (things): one sepulchrum, more than one sepulchra (-a, not -i).
+
+## Describing words (adjectives)
+
+* They match the person or thing they describe:
+
+| | man | woman |
+|---|---|---|
+| subject, one | benignus | benigna |
+| object, one | benignum | benignam |
+| subject, more than one | benigni | benignae |
+
+* Examples: pater benignus, Patrem benignum habeo, Matrem severam habes, Illi sunt benigni, Uxores benignae sunt. Pius works the same: vir pius, viri pii, maritum pium.
+* senilis and familiaris have one form for men and women: Maritus senilis est, but maritum senilem habet.
+
+## Verb endings
+
+| | doceo type (teach) | scribo type (write) | servo type (save) |
+|---|---|---|---|
+| I | doceo | scribo | servo |
+| you (one) | doces | scribis | servas |
+| he / she | docet | scribit | servat |
+| we | docemus | scribimus | servamus |
+| you (all) | docetis | scribitis | servatis |
+| they | docent | scribunt | servant |
+
+* studeo and habeo follow doceo; lego and disco follow scribo; sacrifico follows servo.
+* "I" always ends in -o. Docetis = you all teach; for one person it's doces.
+
+## Small but important
+
+* studeo (study) takes the "to/for" form: Linguae Latinae studeo. disco (learn) takes the normal object: Linguam Latinam disco.
+* in + place changes the ending: in libro, in ludo, in urbe. In libro scribo = I write in the book; Librum scribo = I write the book.
+* se habet = is doing (literally "holds oneself"): me habeo (I), te habes (you), se habet (he/she). Stephanus bene se habet.
+* non goes right before the verb: Pater senilis non est severus.
+* quot = how many; quod = which/that. Quot libros habes?
+* eius = his/her (one owner), eorum = their. They never change: pater eius, mater eius.
+* ille = he, illum = him, illi = they, illos = them: Ille me servat et ego illum servo.
+* cotidie (daily) and quoque (also) never change form.
+* Latinus is written with a capital letter (from Latium): litteras Latinas.
+
 #############################
 
 # Section 1, Unit 1
