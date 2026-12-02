@@ -71,6 +71,9 @@
 * cotidie (daily) and quoque (also) never change form.
 * Latinus is written with a capital letter (from Latium): litteras Latinas.
 * sed = but; it never changes form: Pater non est severus, sed benignus.
+* City names for "in" take no in, only a changed ending: Bostonia -> Bostoniae (in Boston), Novum Eboracum -> Novi Eboraci (in New York): Familia mea Bostoniae habitat.
+* natus est = he was born (nata est for a woman): Iuvenis Novi Eboraci natus est.
+* num starts a question that expects "no": Num Bostoniae habitas? = Surely you do not live in Boston?
 
 #############################
 
@@ -1089,3 +1092,7 @@
 *en*= The father saves the relatives daily. *lat*= Cotidie pater familiares servat.
 
 *en*= The paterfamilias has a mother. *lat*= Paterfamilias matrem habet.
+
+*en*= The young man was born in New York. *lat*= Iuvenis Novi Eboraci natus est.
+
+*en*= Marcus lives in New York. *lat*= Marcus Novi Eboraci habitat.
