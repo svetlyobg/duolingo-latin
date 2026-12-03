@@ -169,7 +169,7 @@
 
 *en*= The sister is in the city, but the brother is at home. *lat*= Soror est in urbe, sed frater est domi.
 
-*en*= You are not a woman, but you are a girl. *lat*= Tu est non femina, sed es puella.
+*en*= You are not a woman, but you are a girl. *lat*= Tu es non femina, sed es puella.
 
 *en*= Who studies at home? *lat*= Quis domi studet?
 
