@@ -74,6 +74,8 @@
 * City names for "in" take no in, only a changed ending: Bostonia -> Bostoniae (in Boston), Novum Eboracum -> Novi Eboraci (in New York): Familia mea Bostoniae habitat.
 * natus est = he was born (nata est for a woman): Iuvenis Novi Eboraci natus est.
 * num starts a question that expects "no": Num Bostoniae habitas? = Surely you do not live in Boston?
+* illa = she: Illa est benigna.
+* est at the start can mean there is: Est paterfamilias = There is a head of the house.
 
 #############################
 
