@@ -357,7 +357,7 @@
 
 *en*= Hello, Livia and Corinna! *lat*= Salvete, Livia et Corinna!
 
-*en*= Hello, who are you? *lat*=
+*en*= Hello, who are you? *lat*= Salve, quis es tu?
 
 *en*= Do you live in California? *lat*= Habitasne in California?
 
@@ -376,8 +376,6 @@
 *en*= What does Livia have? *lat*= Quid Livia habet?
 
 *en*= How does the woman feel? *lat*= Quomodo femina se habet?
-
-*en*= Hello, who are you? *lat*= Salve, quis es tu?
 
 *en*= How is Stephanus? *lat*= Quid agit Stephanus?
 
