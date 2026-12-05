@@ -69,7 +69,7 @@
 * eius = his/her (one owner), eorum = their. They never change: pater eius, mater eius.
 * ille = he, illum = him, illi = they, illos = them: Ille me servat et ego illum servo.
 * cotidie (daily) and quoque (also) never change form.
-* Latinus is written with a capital letter (from Latium): litteras Latinas.
+* Latinus is written with a capital letter (from Latium): litteras Latinas. Littera (letter) has a double -tt-: litteras, not literas.
 * sed = but; it never changes form: Pater non est severus, sed benignus.
 * City names for "in" take no in, only a changed ending: Bostonia -> Bostoniae (in Boston), Novum Eboracum -> Novi Eboraci (in New York), Roma -> Romae (in Rome): Familia mea Bostoniae habitat, Discipula Romae studet.
 * natus est = he was born (nata est for a woman): Iuvenis Novi Eboraci natus est.
@@ -1103,3 +1103,7 @@
 *en*= The student learns languages. *lat*= Discipulus linguas discit.
 
 *en*= I learn Latin. *lat*= Latinam linguam disco.
+
+*en*= You teach in a school. *lat*= Tu in ludo doces.
+
+*en*= How many schools are in Rome? *lat*= Quot ludi Romae sunt.
