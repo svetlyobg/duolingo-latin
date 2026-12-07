@@ -77,6 +77,7 @@
 * illa = she: Illa est benigna.
 * est at the start can mean there is: Est paterfamilias = There is a head of the house.
 * ubi = where; it never changes form: Ubi discipuli sunt?
+* velim = I would like (a polite form of volo, I want). Questions add -ne: Velisne vinum? = Would you like wine? Panem velim = I would like bread.
 
 #############################
 
@@ -1110,3 +1111,28 @@
 
 ## Form direct objects
 
+*en*= wine *lat*= vinum
+
+*en*= bread *lat*= panis
+
+*en*= red *lat*= ruber
+
+*en*= You have bread. *lat*= Panem habes.
+
+*en*= I would like bread. *lat*= Panem velim.
+
+*en*= I would like red wine. *lat*= Vinum rubrum velim.
+
+*en*= Would you like bread? *lat*= Velisne panem?
+
+*en*= Would you like wine? *lat*= Velisne vinum?
+
+*en*= The wine is in the market. *lat*= Vinum est in foro.
+
+*en*= The book is in the market. *lat*= Liber est in foro.
+
+*en*= Where is the bread? *lat*= Ubi est panis?
+
+*en*= The bread is in the market. *lat*= Panis est in foro.
+
+*en*= The bread is not in the market. *lat*= Panis non est in foro.
