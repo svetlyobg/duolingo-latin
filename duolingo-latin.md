@@ -30,7 +30,7 @@
 | object | discipulam | discipulas |
 
 * pater type (also mater, uxor, urbs, iuvenis, familiaris): object pater -> patrem, mater -> matrem, uxor -> uxorem. Plural uxores, urbes, iuvenes, familiares - the same form for subject and object.
-* sepulchrum type (things): one sepulchrum, more than one sepulchra (-a, not -i).
+* sepulchrum type (things): one sepulchrum, more than one sepulchra (-a, not -i); also crustulum -> crustula: Quinque crustula habes.
 
 ## Describing words (adjectives)
 
@@ -79,6 +79,9 @@
 * ubi = where; it never changes form: Ubi discipuli sunt?
 * velim = I would like (a polite form of volo, I want). Questions add -ne: Velisne vinum? = Would you like wine? Panem velim = I would like bread.
 
+* hic / haec / hoc = this; plural hi / hae / haec = these. It matches its noun: hoc crustulum, hae olivae. Hae sunt olivae = These are olives.
+* Quanti ... constant? = How much do ... cost? (one thing: Quanti constat?): Quanti olivae constant?
+* Numbers like quattuor (four) and quinque (five) never change form: Quattuor crustula habeo.
 #############################
 
 # Section 1, Unit 1
@@ -1136,3 +1139,33 @@
 *en*= The bread is in the market. *lat*= Panis est in foro.
 
 *en*= The bread is not in the market. *lat*= Panis non est in foro.
+
+*en*= cookie *lat*= crustulum
+
+*en*= I have olives. *lat*= Olivas habeo.
+
+*en*= I would like olives. *lat*= Olivas velim.
+
+*en*= The olives are in the market. *lat*= Olivae sunt in foro.
+
+*en*= These are olives. *lat*= Hae sunt olivae.
+
+*en*= I would like this cookie. *lat*= Hoc crustulum velim.
+
+*en*= These olives are in Rome. *lat*= Hae olivae Romae sunt.
+
+*en*= This cookie is in the market. *lat*= Hoc crustulum in foro est.
+
+*en*= You have five cookies. *lat*= Quinque crustula habes.
+
+*en*= I have four cookies. *lat*= Quattuor crustula habeo.
+
+*en*= How much do cookies cost? *lat*= Quanti crustula constant?
+
+*en*= Would you like olives? *lat*= Velisne olivas?
+
+*en*= I would like a cookie. *lat*= Crustulum velim.
+
+*en*= How much do olives cost? *lat*= Quanti olivae constant?
+
+*en*= Would you like this cookie? *lat*= Velisne hoc crustulum?
