@@ -77,11 +77,13 @@
 * illa = she: Illa est benigna.
 * est at the start can mean there is: Est paterfamilias = There is a head of the house.
 * ubi = where; it never changes form: Ubi discipuli sunt?
-* velim = I would like (a polite form of volo, I want). Questions add -ne: Velisne vinum? = Would you like wine? Panem velim = I would like bread.
+* velim = I would like (a polite form of volo, I want). Questions add -ne: Velisne vinum? = Would you like wine? Panem velim = I would like bread. Velit = he/she/it would like: Femina olivas velit = The woman would like olives.
 
 * hic / haec / hoc = this; plural hi / hae / haec = these. It matches its noun: hoc crustulum, hae olivae. Hae sunt olivae = These are olives.
 * Quanti ... constant? = How much do ... cost? (one thing: Quanti constat?): Quanti olivae constant?
-* Numbers like quattuor (four) and quinque (five) never change form: Quattuor crustula habeo.
+* Numbers like quattuor (four), quinque (five) and triginta (thirty) never change form: Quattuor crustula habeo. Quaeso, da mihi triginta crustula.
+* constat (costs) takes the price as it is: Panis decem nummis constat = The bread costs ten coins.
+
 #############################
 
 # Section 1, Unit 1
@@ -1169,3 +1171,31 @@
 *en*= How much do olives cost? *lat*= Quanti olivae constant?
 
 *en*= Would you like this cookie? *lat*= Velisne hoc crustulum?
+
+*en*= ten *lat*= decem
+
+*en*= twenty *lat*= viginti
+
+*en*= thirty *lat*= triginta
+
+*en*= coins *lat*= nummi
+
+*en*= Give me a cookie. *lat*= Da mihi crustulum.
+
+*en*= The woman would like olives. *lat*= Femina olivas velit.
+
+*en*= Please give me bread. *lat*= Quaeso, da mihi panem.
+
+*en*= The bread costs ten coins. *lat*= Panis decem nummis constat.
+
+*en*= Corinna would like red wine. *lat*= Corinna vinum rubrum velit.
+
+*en*= please *lat*= quaeso
+
+*en*= I would like twenty olives. *lat*= Viginti olivas velim.
+
+*en*= Please give me this wine. *lat*= Quaeso, da mihi hoc vinum.
+
+*en*= Red wine costs thirty coins. *lat*= Vinum rubrum triginta nummis constat.
+
+*en*= Please give me thirty cookies. *lat*= Quaeso, da mihi triginta crustula.
