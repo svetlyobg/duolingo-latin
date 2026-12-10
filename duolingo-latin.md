@@ -1199,3 +1199,9 @@
 *en*= Red wine costs thirty coins. *lat*= Vinum rubrum triginta nummis constat.
 
 *en*= Please give me thirty cookies. *lat*= Quaeso, da mihi triginta crustula.
+
+*en*= How many cookies would Marcus like? *lat*= Quot crustula Marcus velit?
+
+*en*= How much do olives and cookies cost? *lat*= Quanti olivae et crustula constant?
+
+*en*= These olives are not in the market. *lat*= Hae olivae non sunt in foro.
