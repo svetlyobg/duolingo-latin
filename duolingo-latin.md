@@ -44,6 +44,7 @@
 
 * Examples: pater benignus, Patrem benignum habeo, Matrem severam habes, Illi sunt benigni, Uxores benignae sunt. Pius works the same: vir pius, viri pii, maritum pium.
 * senilis and familiaris have one form for men and women: Maritus senilis est, but maritum senilem habet.
+* Neuter nouns (vinum, sepulchrum) keep -um for the adjective in both subject and object: vinum rubrum, Vinum rubrum habeo = I have red wine.
 
 ## Verb endings
 
@@ -1205,3 +1206,9 @@
 *en*= How much do olives and cookies cost? *lat*= Quanti olivae et crustula constant?
 
 *en*= These olives are not in the market. *lat*= Hae olivae non sunt in foro.
+
+*en*= Would you like red wine? *lat*= Velisne vinum rubrum?
+
+*en*= I have red wine. *lat*= Vinum rubrum habeo.
+
+*en*= I would like wine and bread. *lat*= Vinum et panem velim.
