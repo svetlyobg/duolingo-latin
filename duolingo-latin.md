@@ -1212,3 +1212,5 @@
 *en*= I have red wine. *lat*= Vinum rubrum habeo.
 
 *en*= I would like wine and bread. *lat*= Vinum et panem velim.
+
+*en*= The student has a cookie. *lat*= Discipulus crustulum habet.
