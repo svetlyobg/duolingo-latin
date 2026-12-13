@@ -78,11 +78,11 @@
 * illa = she: Illa est benigna.
 * est at the start can mean there is: Est paterfamilias = There is a head of the house.
 * ubi = where; it never changes form: Ubi discipuli sunt?
-* velim = I would like (a polite form of volo, I want). Questions add -ne: Velisne vinum? = Would you like wine? Panem velim = I would like bread. Velit = he/she/it would like: Femina olivas velit = The woman would like olives.
+* velim = I would like (a polite form of volo, I want). Questions add -ne: Velisne vinum? = Would you like wine? Panem velim = I would like bread. Velit = he/she/it would like: Femina olivas velit = The woman would like olives. Puella crustulum velit = The girl would like a cookie (velit is the verb; crustulum is the object, not the verb).
 
 * hic / haec / hoc = this; plural hi / hae / haec = these. It matches its noun: hoc crustulum, hae olivae. Hae sunt olivae = These are olives.
 * Quanti ... constant? = How much do ... cost? (one thing: Quanti constat?): Quanti olivae constant?
-* Numbers like quattuor (four), quinque (five) and triginta (thirty) never change form: Quattuor crustula habeo. Quaeso, da mihi triginta crustula.
+* Numbers like quattuor (four), quinque (five), triginta (thirty) and viginti (twenty) never change form: Quattuor crustula habeo. Quaeso, da mihi triginta crustula. Hoc vinum viginti nummis constat.
 * constat (costs) takes the price as it is: Panis decem nummis constat = The bread costs ten coins.
 
 #############################
@@ -1214,3 +1214,23 @@
 *en*= I would like wine and bread. *lat*= Vinum et panem velim.
 
 *en*= The student has a cookie. *lat*= Discipulus crustulum habet.
+
+*en*= He would like thirty olives. *lat*= Triginta olivas velit.
+
+*en*= A cookie costs four coins. *lat*= Crustulum quattuor nummis constat.
+
+*en*= Wine costs twenty coins. *lat*= Vinum viginti nummis constat.
+
+*en*= The girl would like a cookie. *lat*= Puella crustulum velit.
+
+*en*= Livia, give me the wine. *lat*= Livia, da mihi vinum.
+
+*en*= This wine costs twenty coins. *lat*= Hoc vinum viginti nummis constat.
+
+*en*= The boy would like ten cookies. *lat*= Puer decem crustula velit.
+
+*en*= Livia, please give me the wine. *lat*= Livia, quaeso, da mihi vinum.
+
+*en*= Please give me olives. *lat*= Quaeso, da mihi olivas.
+
+*en*= I would like twenty olives. *lat*= Viginti velim olivas.
