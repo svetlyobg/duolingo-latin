@@ -1234,3 +1234,5 @@
 *en*= Please give me olives. *lat*= Quaeso, da mihi olivas.
 
 *en*= I would like twenty olives. *lat*= Viginti velim olivas.
+
+*en*= Wine is in the forum. *lat*= Vinum est in foro.
