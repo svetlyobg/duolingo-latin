@@ -1236,3 +1236,9 @@
 *en*= I would like twenty olives. *lat*= Viginti velim olivas.
 
 *en*= Wine is in the forum. *lat*= Vinum est in foro.
+
+*en*= California is an American state. *lat*= California est civitas Americana.
+
+*en*= Boston and New York are cities. *lat*= Bostonia et Novum Eboracum urbes sunt.
+
+*en*= Wine costs twenty coins. *lat*= Vinum nummis constat viginti.
