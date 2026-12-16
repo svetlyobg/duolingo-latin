@@ -1242,3 +1242,9 @@
 *en*= Boston and New York are cities. *lat*= Bostonia et Novum Eboracum urbes sunt.
 
 *en*= Wine costs twenty coins. *lat*= Vinum nummis constat viginti.
+
+*en*= You teach in school. *lat*= Tu in ludo doces.
+
+*en*= Stephanus is a man. *lat*= Stephanus est vir.
+
+*en*= The father saves the relatives. *lat*= Pater familiares servat.
