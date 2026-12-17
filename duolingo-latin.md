@@ -1248,3 +1248,5 @@
 *en*= Stephanus is a man. *lat*= Stephanus est vir.
 
 *en*= The father saves the relatives. *lat*= Pater familiares servat.
+
+*en*= That head of the house is kind. *lat*= Paterfamilias est benignus.
