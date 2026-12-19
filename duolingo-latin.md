@@ -1250,3 +1250,12 @@
 *en*= The father saves the relatives. *lat*= Pater familiares servat.
 
 *en*= That head of the house is kind. *lat*= Paterfamilias est benignus.
+
+*en*= Where is the bread? *lat*= Ubi panis est?
+
+*en*= I would like bread and cookies. *lat*= Panem et crustula velim.
+
+*en*= I would like ten cookies. *lat*= Decem crustula velim.
+
+## Discuss travel
+
