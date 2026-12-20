@@ -59,6 +59,7 @@
 
 * studeo and habeo follow doceo; lego and disco follow scribo; sacrifico follows servo.
 * "I" always ends in -o. Docetis = you all teach; for one person it's doces.
+* condo (build) follows doceo in these forms: condo, condis, condit (Urbes condis = you build cities). visito (visit) follows servo: visito, visitas, visitat (Marcum visitat = she visits Marcus).
 
 ## Small but important
 
@@ -1259,3 +1260,30 @@
 
 ## Discuss travel
 
+*en*= I build cities. *lat*= Urbes condo.
+
+*en*= You build the cities. *lat*= Urbes condis.
+
+*en*= I build the city. *lat*= Ego urbem condo.
+
+*en*= The boy builds cities. *lat*= Puer urbes condit.
+
+*en*= I visit relatives. *lat*= Familiares visito.
+
+*en*= You build a city. *lat*= Tu urbem condis.
+
+*en*= I establish many cities. *lat*= Multas urbes condo.
+
+*en*= You visit the grave. *lat*= Sepulchrum visitas.
+
+*en*= Marcus does not build a city. *lat*= Marcus urbem non condit.
+
+*en*= Stephanus visits Marcus. *lat*= Stephanus Marcum visitat.
+
+*en*= I visit. *lat*= Visito.
+
+*en*= She visits Marcus. *lat*= Marcum visitat.
+
+*en*= Marcus builds many cities. *lat*= Marcus multas urbes condit.
+
+*en*= I am learning many languages. *lat*= Multas linguas disco.
