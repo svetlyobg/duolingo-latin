@@ -61,10 +61,14 @@
 * "I" always ends in -o. Docetis = you all teach; for one person it's doces.
 * condo (build) follows doceo in these forms: condo, condis, condit (Urbes condis = you build cities). visito (visit) follows servo: visito, visitas, visitat (Marcum visitat = she visits Marcus).
 
+* venio (come) has its own endings: venio, venis, venit, venimus, venitis, veniunt. Pueri ab Italia veniunt = the boys come from Italy.
+
 ## Small but important
 
 * studeo (study) takes the "to/for" form: Linguae Latinae studeo. disco (learn) takes the normal object: Linguam Latinam disco.
 * in + place changes the ending: in libro, in ludo, in urbe. In libro scribo = I write in the book; Librum scribo = I write the book.
+
+* ab + place = from, and unde = from where (Unde venis? = Where do you come from?). For movement into a place, the ending is -em: in urbem venit = comes into the city.
 * se habet = is doing (literally "holds oneself"): me habeo (I), te habes (you), se habet (he/she). Stephanus bene se habet.
 * non goes right before the verb: Pater senilis non est severus.
 * quot = how many; quod = which/that. Quot libros habes?
@@ -1287,3 +1291,33 @@
 *en*= Marcus builds many cities. *lat*= Marcus multas urbes condit.
 
 *en*= I am learning many languages. *lat*= Multas linguas disco.
+
+*en*= Corinna comes into the city. *lat*= Corinna in urbem venit.
+
+*en*= Where does Corinna come from? *lat*= Unde venit Corinna?
+
+*en*= from where *lat*= unde
+
+*en*= Where do I come from? *lat*= Unde venio?
+
+*en*= I come *lat*= venio
+
+*en*= Where do you come from? *lat*= Unde venis?
+
+*en*= You come from Germany. *lat*= Tu a Germania venis.
+
+*en*= from *lat*= ab
+
+*en*= Marcus comes from Germany. *lat*= Marcus a Germania venit.
+
+*en*= The boys come from Italy. *lat*= Pueri ab Italia veniunt.
+
+*en*= The girls come from the city. *lat*= Puellae ab urbe veniunt.
+
+*en*= I come from the city. *lat*= Ab urbe venio.
+
+*en*= Marcus is now coming into the city. *lat*= Marcus nunc in urbem venit.
+
+*en*= now *lat*= nunc
+
+*en*= Marcus and Livia are coming from the city now. *lat*= Marcus et Livia nunc ab urbe veniunt.
