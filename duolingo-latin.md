@@ -31,6 +31,7 @@
 
 * pater type (also mater, uxor, urbs, iuvenis, familiaris): object pater -> patrem, mater -> matrem, uxor -> uxorem. Plural uxores, urbes, iuvenes, familiares - the same form for subject and object.
 * sepulchrum type (things): one sepulchrum, more than one sepulchra (-a, not -i); also crustulum -> crustula: Quinque crustula habes.
+* iter (journey) is neuter, so the form stays the same as subject or object: Iter facio = I make a journey; Longum iter est = It is a long journey.
 
 ## Describing words (adjectives)
 
@@ -62,6 +63,7 @@
 * condo (build) follows doceo in these forms: condo, condis, condit (Urbes condis = you build cities). visito (visit) follows servo: visito, visitas, visitat (Marcum visitat = she visits Marcus).
 
 * venio (come) has its own endings: venio, venis, venit, venimus, venitis, veniunt. Pueri ab Italia veniunt = the boys come from Italy.
+* facio (make) has its own endings: facio, facis, facit, facimus, facitis, faciunt. Iter facis = you make a journey; Corinna et Livia iter faciunt = Corinna and Livia make a journey.
 
 ## Small but important
 
@@ -69,6 +71,7 @@
 * in + place changes the ending: in libro, in ludo, in urbe. In libro scribo = I write in the book; Librum scribo = I write the book.
 
 * ab + place = from, and unde = from where (Unde venis? = Where do you come from?). For movement into a place, the ending is -em: in urbem venit = comes into the city.
+* ad + place = to, and the place takes -em: ad urbem = to the city (Stephanus iter ad urbem facit). ab keeps the -e ending: ab urbe = from the city. Quo iter facis? = Where do you travel?
 * se habet = is doing (literally "holds oneself"): me habeo (I), te habes (you), se habet (he/she). Stephanus bene se habet.
 * non goes right before the verb: Pater senilis non est severus.
 * quot = how many; quod = which/that. Quot libros habes?
@@ -1321,3 +1324,31 @@
 *en*= now *lat*= nunc
 
 *en*= Marcus and Livia are coming from the city now. *lat*= Marcus et Livia nunc ab urbe veniunt.
+
+*en*= I make a journey. *lat*= Iter facio.
+
+*en*= It is a long journey. *lat*= Longum iter est.
+
+*en*= I make. *lat*= facio
+
+*en*= I make a long journey. *lat*= Longum iter facio.
+
+*en*= Livia makes a journey. *lat*= Livia iter facit.
+
+*en*= You make a long journey. *lat*= Iter longum facis.
+
+*en*= Corinna makes a long journey. *lat*= Corinna iter longum facit.
+
+*en*= You make a journey from the city. *lat*= Ab urbe iter facis.
+
+*en*= Where do you travel? *lat*= Quo iter facis?
+
+*en*= Where do they make a journey to? *lat*= Quo iter faciunt?
+
+*en*= Corinna and Livia make a journey. *lat*= Corinna et Livia iter faciunt.
+
+*en*= I make a journey to the city. *lat*= Iter ad urbem facio.
+
+*en*= Stephanus makes a journey to the city. *lat*= Stephanus iter ad urbem facit.
+
+*en*= Marcus makes a long journey to the city. *lat*= Marcus ad urbem longum iter facit.
