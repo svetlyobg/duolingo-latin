@@ -64,6 +64,7 @@
 
 * venio (come) has its own endings: venio, venis, venit, venimus, venitis, veniunt. Pueri ab Italia veniunt = the boys come from Italy.
 * facio (make) has its own endings: facio, facis, facit, facimus, facitis, faciunt. Iter facis = you make a journey; Corinna et Livia iter faciunt = Corinna and Livia make a journey.
+* eo (go) is irregular: eo, is, it, imus, itis, eunt. Domum eo = I go home; Domum is = you go home; Viri domum eunt = the men go home.
 
 ## Small but important
 
@@ -92,6 +93,9 @@
 * Quanti ... constant? = How much do ... cost? (one thing: Quanti constat?): Quanti olivae constant?
 * Numbers like quattuor (four), quinque (five), triginta (thirty) and viginti (twenty) never change form: Quattuor crustula habeo. Quaeso, da mihi triginta crustula. Hoc vinum viginti nummis constat.
 * constat (costs) takes the price as it is: Panis decem nummis constat = The bread costs ten coins.
+* domus (house, home) has its own forms: domum = (to) home, with no ad or in (Corinna domum it = Corinna goes home); domo = from home (Domo venio = I come from home).
+* cum (with) takes the name or noun unchanged: cum Livia, cum Corinna, cum puella (Stephanus cum Livia ad forum it = Stephanus goes to the market with Livia).
+* forum (market) is neuter, so it stays -um after ad: ad forum (to the market).
 
 #############################
 
@@ -1352,3 +1356,35 @@
 *en*= Stephanus makes a journey to the city. *lat*= Stephanus iter ad urbem facit.
 
 *en*= Marcus makes a long journey to the city. *lat*= Marcus ad urbem longum iter facit.
+
+*en*= Now I go. *lat*= Nunc eo.
+
+*en*= I go home. *lat*= Domum eo.
+
+*en*= You go home. *lat*= Domum is.
+
+*en*= I come from home. *lat*= Domo venio.
+
+*en*= I go to the market. *lat*= Ad forum eo.
+
+*en*= You go to the market. *lat*= Ad forum is.
+
+*en*= You come from home. *lat*= Tu domo venis.
+
+*en*= The men go home. *lat*= Viri domum eunt.
+
+*en*= Marcus and Corinna go to the market. *lat*= Marcus et Corinna ad forum eunt.
+
+*en*= Corinna goes home. *lat*= Corinna domum it.
+
+*en*= Who is going to the market? *lat*= Quis ad forum it?
+
+*en*= The boy goes to the city with the girl. *lat*= Puer cum puella ad urbem it.
+
+*en*= with *lat*= cum
+
+*en*= I go from home. *lat*= Ego domo eo.
+
+*en*= Stephanus goes to the market with Livia. *lat*= Stephanus cum Livia ad forum it.
+
+*en*= Stephanus goes to the market with Corinna. *lat*= Stephanus cum Corinna ad forum it.
