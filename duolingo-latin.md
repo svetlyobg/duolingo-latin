@@ -1388,3 +1388,17 @@
 *en*= Stephanus goes to the market with Livia. *lat*= Stephanus cum Livia ad forum it.
 
 *en*= Stephanus goes to the market with Corinna. *lat*= Stephanus cum Corinna ad forum it.
+
+*en*= Where do you travel to? *lat*= Quo iter facis?
+
+*en*= to *lat*= ad
+
+*en*= Daily you visit mother. *lat*= Cotidie matrem visitas.
+
+*en*= Where are you coming from now? *lat*= Unde nunc venis?
+
+*en*= The dutiful husband daily makes the journey. *lat*= Maritus pius cotidie iter facit.
+
+*en*= The mother visits Marcus daily. *lat*= Cotidie mater Marcum visitat.
+
+*en*= Marcus and Stephanus make a journey. *lat*= Marcus et Stephanus iter faciunt.
