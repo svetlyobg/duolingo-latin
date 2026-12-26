@@ -44,6 +44,7 @@
 | subject, more than one | benigni | benignae |
 
 * Examples: pater benignus, Patrem benignum habeo, Matrem severam habes, Illi sunt benigni, Uxores benignae sunt. Pius works the same: vir pius, viri pii, maritum pium.
+* Object, more than one, woman: benignas. Tu multas urbes condis = you build many cities (multas matches urbes, a feminine object plural).
 * senilis and familiaris have one form for men and women: Maritus senilis est, but maritum senilem habet.
 * Neuter nouns (vinum, sepulchrum) keep -um for the adjective in both subject and object: vinum rubrum, Vinum rubrum habeo = I have red wine.
 
@@ -71,7 +72,7 @@
 * studeo (study) takes the "to/for" form: Linguae Latinae studeo. disco (learn) takes the normal object: Linguam Latinam disco.
 * in + place changes the ending: in libro, in ludo, in urbe. In libro scribo = I write in the book; Librum scribo = I write the book.
 
-* ab + place = from, and unde = from where (Unde venis? = Where do you come from?). For movement into a place, the ending is -em: in urbem venit = comes into the city.
+* ab + place = from, and unde = from where (Unde venis? = Where do you come from?). Before a consonant it is a: a California venio = I come from California. For movement into a place, the ending is -em: in urbem venit = comes into the city.
 * ad + place = to, and the place takes -em: ad urbem = to the city (Stephanus iter ad urbem facit). ab keeps the -e ending: ab urbe = from the city. Quo iter facis? = Where do you travel?
 * se habet = is doing (literally "holds oneself"): me habeo (I), te habes (you), se habet (he/she). Stephanus bene se habet.
 * non goes right before the verb: Pater senilis non est severus.
@@ -1402,3 +1403,21 @@
 *en*= The mother visits Marcus daily. *lat*= Cotidie mater Marcum visitat.
 
 *en*= Marcus and Stephanus make a journey. *lat*= Marcus et Stephanus iter faciunt.
+
+*en*= Corinna builds four cities. *lat*= Corinna quattuor urbes condit.
+
+*en*= You build many cities. *lat*= Tu multas urbes condis.
+
+*en*= I build cities. *lat*= Ego urbes condo.
+
+*en*= I visit mother and father. *lat*= Matrem et patrem visito.
+
+*en*= I visit the graves and sacrifice. *lat*= Visito sepulchra et sacrifico.
+
+*en*= I come from California. *lat*= Ego a California venio.
+
+*en*= Marcus and Livia now are coming from the city. *lat*= Marcus et Livia nunc ab urbe veniunt.
+
+*en*= Marcus is coming into the city now. *lat*= Marcus nunc in urbem venit.
+
+*en*= You come from Italy. *lat*= Ab Italia venis.
