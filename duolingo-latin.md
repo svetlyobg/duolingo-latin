@@ -71,6 +71,7 @@
 
 * studeo (study) takes the "to/for" form: Linguae Latinae studeo. disco (learn) takes the normal object: Linguam Latinam disco.
 * in + place changes the ending: in libro, in ludo, in urbe. In libro scribo = I write in the book; Librum scribo = I write the book.
+* in + object form = into (movement): Pueri et puellae in ludos eunt = The boys and girls go into the schools. Compare in ludo = in the school.
 
 * ab + place = from, and unde = from where (Unde venis? = Where do you come from?). Before a consonant it is a: a California venio = I come from California. For movement into a place, the ending is -em: in urbem venit = comes into the city.
 * ad + place = to, and the place takes -em: ad urbem = to the city (Stephanus iter ad urbem facit). ab keeps the -e ending: ab urbe = from the city. Quo iter facis? = Where do you travel?
@@ -1425,3 +1426,11 @@
 *en*= Marcus makes a long journey to the city. *lat*= Marcus iter longum ad urbem facit.
 
 *en*= You make a journey to the city. *lat*= Ad urbem iter facis.
+
+*en*= Stephanus goes home. *lat*= Stephanus domum it.
+
+*en*= Now you go from home. *lat*= Nunc domo itis.
+
+*en*= The boys and girls go into the schools. *lat*= Pueri et puellae in ludos eunt.
+
+*en*= She goes to the grave and sacrifices. *lat*= Ad sepulchrum it et sacrificat.
