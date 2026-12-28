@@ -1421,3 +1421,7 @@
 *en*= Marcus is coming into the city now. *lat*= Marcus nunc in urbem venit.
 
 *en*= You come from Italy. *lat*= Ab Italia venis.
+
+*en*= Marcus makes a long journey to the city. *lat*= Marcus iter longum ad urbem facit.
+
+*en*= You make a journey to the city. *lat*= Ad urbem iter facis.
