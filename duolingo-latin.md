@@ -75,6 +75,7 @@
 
 * ab + place = from, and unde = from where (Unde venis? = Where do you come from?). Before a consonant it is a: a California venio = I come from California. For movement into a place, the ending is -em: in urbem venit = comes into the city.
 * ad + place = to, and the place takes -em: ad urbem = to the city (Stephanus iter ad urbem facit). ab keeps the -e ending: ab urbe = from the city. Quo iter facis? = Where do you travel?
+* ab, ad, in and cum stay right before their noun; the verb cannot go between them: Ab Italia venis (not Ab venis Italia), Ad forum eo (not Ad eo forum).
 * se habet = is doing (literally "holds oneself"): me habeo (I), te habes (you), se habet (he/she). Stephanus bene se habet.
 * non goes right before the verb: Pater senilis non est severus.
 * quot = how many; quod = which/that. Quot libros habes?
@@ -1434,3 +1435,7 @@
 *en*= The boys and girls go into the schools. *lat*= Pueri et puellae in ludos eunt.
 
 *en*= She goes to the grave and sacrifices. *lat*= Ad sepulchrum it et sacrificat.
+
+*en*= The girls go to the city. *lat*= Puellae ad urbem eunt.
+
+*en*= You go to the market. *lat*= Ad forum itis.
