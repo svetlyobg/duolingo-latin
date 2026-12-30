@@ -90,6 +90,7 @@
 * illa = she: Illa est benigna.
 * est at the start can mean there is: Est paterfamilias = There is a head of the house.
 * ubi = where; it never changes form: Ubi discipuli sunt?
+* quo = where to (movement), unlike ubi (location): Quo iter facit Corinna? = To where does Corinna make a journey?
 * velim = I would like (a polite form of volo, I want). Questions add -ne: Velisne vinum? = Would you like wine? Panem velim = I would like bread. Velit = he/she/it would like: Femina olivas velit = The woman would like olives. Puella crustulum velit = The girl would like a cookie (velit is the verb; crustulum is the object, not the verb).
 
 * hic / haec / hoc = this; plural hi / hae / haec = these. It matches its noun: hoc crustulum, hae olivae. Hae sunt olivae = These are olives.
@@ -1439,3 +1440,5 @@
 *en*= The girls go to the city. *lat*= Puellae ad urbem eunt.
 
 *en*= You go to the market. *lat*= Ad forum itis.
+
+*en*= To where does Corinna make a journey? *lat*= Quo iter facit Corinna?
