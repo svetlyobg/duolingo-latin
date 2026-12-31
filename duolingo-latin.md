@@ -1442,3 +1442,9 @@
 *en*= You go to the market. *lat*= Ad forum itis.
 
 *en*= To where does Corinna make a journey? *lat*= Quo iter facit Corinna?
+
+*en*= Hello, what is your name? *lat*= Salve, quid tibi est nomen?
+
+*en*= You have students. *lat*= Habes discipulos.
+
+*en*= The book is in New York. *lat*= Liber Novi Eboraci est.
