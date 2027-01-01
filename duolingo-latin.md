@@ -77,7 +77,7 @@
 * ad + place = to, and the place takes -em: ad urbem = to the city (Stephanus iter ad urbem facit). ab keeps the -e ending: ab urbe = from the city. Quo iter facis? = Where do you travel?
 * ab, ad, in and cum stay right before their noun; the verb cannot go between them: Ab Italia venis (not Ab venis Italia), Ad forum eo (not Ad eo forum).
 * se habet = is doing (literally "holds oneself"): me habeo (I), te habes (you), se habet (he/she). Stephanus bene se habet.
-* non goes right before the verb: Pater senilis non est severus.
+* non goes right before the verb: Pater senilis non est severus. It can also go before a phrase that it negates: Panis non in foro est = The bread is not in the market.
 * quot = how many; quod = which/that. Quot libros habes?
 * eius = his/her (one owner), eorum = their. They never change: pater eius, mater eius.
 * ille = he, illum = him, illi = they, illos = them: Ille me servat et ego illum servo.
@@ -1448,3 +1448,9 @@
 *en*= You have students. *lat*= Habes discipulos.
 
 *en*= The book is in New York. *lat*= Liber Novi Eboraci est.
+
+*en*= The bread is not in the market. *lat*= Panis non in foro est.
+
+*en*= These olives are not in the market. *lat*= Hae olivae non in foro sunt.
+
+*en*= The bread is in the market. *lat*= Panis in foro est.
